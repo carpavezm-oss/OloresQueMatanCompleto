@@ -1,0 +1,16 @@
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\config\SecurityConfig.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\config\SwaggerConfig.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\controllers\ImagenBlogController.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\controllers\ImagenController.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\dto\ImagenDto.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\dto\ImagenPatch.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\exceptions\GlobalExceptionHandler.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\exceptions\ResourceNotFoundException.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\ImagenesApplication.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\models\ImagenBlogModel.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\models\ImagenModel.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\repositories\ImagenBlogRepository.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\repositories\ImagenRepository.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\services\ImagenBlogService.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\services\ImagenService.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\imagenes\src\main\java\com\example\imagenes\services\ProductoClient.java

@@ -1,0 +1,12 @@
+com\example\imagenes\exceptions\ResourceNotFoundException.class
+com\example\imagenes\models\ImagenModel.class
+com\example\imagenes\services\ImagenService.class
+com\example\imagenes\controllers\ImagenController.class
+com\example\imagenes\config\SecurityConfig.class
+com\example\imagenes\ImagenesApplication.class
+com\example\imagenes\services\ProductoClient.class
+com\example\imagenes\dto\ImagenDto.class
+com\example\imagenes\config\SwaggerConfig.class
+com\example\imagenes\exceptions\GlobalExceptionHandler.class
+com\example\imagenes\repositories\ImagenRepository.class
+com\example\imagenes\dto\ImagenPatch.class
