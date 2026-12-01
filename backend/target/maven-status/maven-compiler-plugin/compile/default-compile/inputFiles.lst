@@ -1,0 +1,15 @@
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\BackendApplication.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\config\SecurityConfig.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\config\SwaggerConfig.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\controllers\BoletaController.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\dto\BoletaResponse.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\dto\CompraRequest.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\exceptions\GlobalExceptionHandler.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\exceptions\ResourceNotFoundException.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\models\BoletaModel.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\models\DetalleBoletaModel.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\repositories\BoletaRepository.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\repositories\DetalleBoletaRepository.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\services\BoletaService.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\services\ComunaClient.java
+C:\Users\pavez\OneDrive\Desktop\proyecto_final_fullstack\backend\src\main\java\com\example\backend\services\ProductoClient.java
